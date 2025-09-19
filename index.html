@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Studio Pro - Professional Photography & Photoshoot Services</title>
+    <meta name="description" content="Professional photography studio specializing in portraits, commercial shoots, and event photography. Book your session today.">
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Floating Elements -->
+    <div class="floating-elements">
+        <div class="floating-circle"></div>
+        <div class="floating-circle"></div>
+        <div class="floating-circle"></div>
+    </div>
+
+    <!-- Header -->
+    <header class="header">
+        <nav class="navbar">
+            <div class="nav-container">
+                <div class="logo">
+                    <h1>Studio Pro</h1>
+                </div>
+                <ul class="nav-menu">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#gallery">Gallery</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+                <div class="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>Capturing Life's Beautiful Moments</h1>
+            <p>Professional photography services for all your special occasions</p>
+        </div>
+        <div class="hero-overlay"></div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="section-header">
+                <h2>About Studio Pro</h2>
+                <p>Where artistry meets professionalism</p>
+            </div>
+            <div class="about-content">
+                <div class="about-text">
+                    <h3>Professional Photography Excellence</h3>
+                    <p>With years of experience in the photography industry, we specialize in capturing the essence of every moment. Our state-of-the-art studio and professional equipment ensure the highest quality results for all your photography needs.</p>
+                    <ul class="about-features">
+                        <li>Professional studio lighting</li>
+                        <li>High-end camera equipment</li>
+                        <li>Experienced photographers</li>
+                        <li>Post-production services</li>
+                    </ul>
+                </div>
+                <div class="about-image">
+                    <img src="images/studio-setup.jpg" alt="Professional photography studio setup">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services">
+        <div class="container">
+            <div class="section-header">
+                <h2>Our Services</h2>
+                <p>Professional photography for every occasion</p>
+            </div>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">📸</div>
+                    <h3>Portrait Photography</h3>
+                    <p>Professional headshots and personal portraits with studio lighting and expert composition.</p>
+                    <ul>
+                        <li>Individual portraits</li>
+                        <li>Family photos</li>
+                        <li>Professional headshots</li>
+                        <li>Maternity shoots</li>
+                    </ul>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">🏢</div>
+                    <h3>Commercial Photography</h3>
+                    <p>High-quality commercial photography for businesses, products, and corporate events.</p>
+                    <ul>
+                        <li>Product photography</li>
+                        <li>Corporate events</li>
+                        <li>Business portraits</li>
+                        <li>Marketing materials</li>
+                    </ul>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">💍</div>
+                    <h3>Wedding Photography</h3>
+                    <p>Complete wedding day coverage capturing every precious moment of your special celebration.</p>
+                    <ul>
+                        <li>Ceremony photography</li>
+                        <li>Reception coverage</li>
+                        <li>Bridal portraits</li>
+                        <li>Family group photos</li>
+                        <li>Candid moments</li>
+                    </ul>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">💕</div>
+                    <h3>Pre-Wedding Shoots</h3>
+                    <p>Romantic pre-wedding photography sessions to capture your love story before the big day.</p>
+                    <ul>
+                        <li>Engagement sessions</li>
+                        <li>Couple portraits</li>
+                        <li>Outdoor locations</li>
+                        <li>Save-the-date photos</li>
+                        <li>Theme-based shoots</li>
+                    </ul>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">🎉</div>
+                    <h3>Event Photography</h3>
+                    <p>Comprehensive event coverage capturing all the important moments of your special occasions.</p>
+                    <ul>
+                        <li>Birthday parties</li>
+                        <li>Corporate events</li>
+                        <li>Anniversaries</li>
+                        <li>Celebrations</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="gallery">
+        <div class="container">
+            <div class="section-header">
+                <h2>Our Portfolio</h2>
+                <p>Explore our recent work</p>
+            </div>
+            <div class="gallery-filters">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="portrait">Portraits</button>
+                <button class="filter-btn" data-filter="wedding">Wedding</button>
+                <button class="filter-btn" data-filter="prewedding">Pre-Wedding</button>
+                <button class="filter-btn" data-filter="commercial">Commercial</button>
+                <button class="filter-btn" data-filter="event">Events</button>
+            </div>
+            <div class="gallery-grid">
+                <!-- Gallery items will be dynamically loaded -->
+                <div class="gallery-item" data-category="portrait">
+                    <img src="images/portrait-1.jpg" alt="Portrait Photography Sample">
+                    <div class="gallery-overlay">
+                        <h4>Portrait Session</h4>
+                        <p>Professional headshot</p>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="commercial">
+                    <img src="images/commercial-1.jpg" alt="Commercial Photography Sample">
+                    <div class="gallery-overlay">
+                        <h4>Product Shoot</h4>
+                        <p>Commercial photography</p>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="wedding">
+                    <img src="images/wedding-1.jpg" alt="Wedding Photography Sample">
+                    <div class="gallery-overlay">
+                        <h4>Wedding Ceremony</h4>
+                        <p>Beautiful wedding moments</p>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="wedding">
+                    <img src="images/wedding-2.jpg" alt="Wedding Reception Photography">
+                    <div class="gallery-overlay">
+                        <h4>Wedding Reception</h4>
+                        <p>Celebration and joy captured</p>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="prewedding">
+                    <img src="images/prewedding-1.jpg" alt="Pre-Wedding Photography Sample">
+                    <div class="gallery-overlay">
+                        <h4>Engagement Session</h4>
+                        <p>Romantic couple portraits</p>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="prewedding">
+                    <img src="images/prewedding-2.jpg" alt="Pre-Wedding Outdoor Shoot">
+                    <div class="gallery-overlay">
+                        <h4>Outdoor Romance</h4>
+                        <p>Love story in nature</p>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="event">
+                    <img src="images/event-1.jpg" alt="Event Photography Sample">
+                    <div class="gallery-overlay">
+                        <h4>Corporate Event</h4>
+                        <p>Professional event coverage</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="section-header">
+                <h2>Get in Touch</h2>
+                <p>Ready to book your session?</p>
+            </div>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h3>Contact Information</h3>
+                    <div class="contact-item">
+                        <strong>✉️ Email:</strong>
+                        <p>dubeyatharv36@gmail.com</p>
+                    </div>
+                    <div class="contact-item">
+                        <strong>🕒 Hours:</strong>
+                        <p>Monday - Friday: 9AM - 6PM<br>
+                        Saturday: 10AM - 4PM<br>
+                        Sunday: By appointment only</p>
+                    </div>
+                </div>
+                <div class="contact-form">
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <input type="text" name="name" placeholder="Your Name" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" name="email" placeholder="Your Email" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="tel" name="phone" placeholder="Your Phone">
+                        </div>
+                        <div class="form-group">
+                            <select name="service" required>
+                                <option value="">Select a Service</option>
+                                <option value="portrait">Portrait Photography</option>
+                                <option value="wedding">Wedding Photography</option>
+                                <option value="prewedding">Pre-Wedding Shoots</option>
+                                <option value="commercial">Commercial Photography</option>
+                                <option value="event">Event Photography</option>
+                                <option value="other">Other</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <textarea name="message" placeholder="Tell us about your project" rows="5"></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Studio Pro</h3>
+                    <p>Professional photography services capturing life's beautiful moments.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#services">Services</a></li>
+                        <li><a href="#gallery">Gallery</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Follow Us</h4>
+                    <div class="social-links">
+                        <a href="#" aria-label="Instagram">📷</a>
+                        <a href="#" aria-label="Facebook">👍</a>
+                        <a href="#" aria-label="Twitter">🐦</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Studio Pro. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js/dist/umd/supabase.min.js"></script>
+    <script>
+      const supabaseUrl = 'https://foukbggjmwpugudnifjr.supabase.co';
+      const supabaseKey = 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImZvdWtiZ2dqbXdwdWd1ZG5pZmpyIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NTgzMDQ0MTIsImV4cCI6MjA3Mzg4MDQxMn0.ZyaiLxLUGugs8WvZDO9SGkjFyiwgYzA6eB8fKJI3eyE';
+      const supabase = supabase.createClient(supabaseUrl, supabaseKey);
+
+      // Example: Test connection by fetching tables
+      supabase
+        .from('your_table_name') // Replace with your actual table name
+        .select('*')
+        .then(response => console.log(response))
+        .catch(error => console.error(error));
+
+      document.getElementById('contactForm').addEventListener('submit', async function(e) {
+        e.preventDefault();
+
+        const form = e.target;
+        const name = form.name.value;
+        const email = form.email.value;
+        const phone = form.phone.value;
+        const service = form.service.value;
+        const message = form.message.value;
+
+        const { error } = await supabase
+          .from('contacts')
+          .insert([
+            { name, email, phone, service, message }
+          ]);
+
+        if (error) {
+          alert('Error submitting form: ' + error.message);
+        } else {
+          alert('Thank you! Your message has been sent.');
+          form.reset();
+        }
+      });
+    </script>
+</body>
+</html>

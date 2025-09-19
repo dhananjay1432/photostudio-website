@@ -1,0 +1,4 @@
+This is a placeholder for missing gallery images.
+You should replace this with an actual placeholder.jpg image file.
+
+For now, the gallery will show a broken image icon for missing images, which is handled by the onerror attribute in the HTML.
